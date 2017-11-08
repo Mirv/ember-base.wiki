@@ -1,5 +1,7 @@
 Status:   https://guides.emberjs.com/v2.16.0/components/defining-a-component/
 
+$ make  ##################################### here was rolling last seen on c9
+$ sudo make install
 
 ## Installation
 
