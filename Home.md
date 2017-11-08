@@ -4,6 +4,7 @@
 1. Check node.js installed
 1. Install emberjs CLI
 1. Install yarn (instead of bower)
+1. Create new application
 1. Tweak live reload for C9
 1. Install watchman
 1. PhantomJS 
@@ -32,6 +33,10 @@
 ## Install Yarn
 
 > `npm install -g yarn`
+
+## Create new application
+
+ember new some-app-name
 
 ## Configure C9 auto loading
 
