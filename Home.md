@@ -89,7 +89,7 @@ cd watchman
 make
 sudo make install
 ```
-* Note if make fails w/`<include python.h>`- python might be downloaded, but isn't installed to path etc ...  `sudo apt-get install python-dev` to get it.
+* Note if make fails w/`<include python.h>`- python might be downloaded, but isn't installed to path etc ...  `sudo apt-get install python-dev` to get it OR `sudo apt update`
 
 
 Your build configuration:
